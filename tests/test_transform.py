@@ -1,5 +1,5 @@
 import pandas as pd
-from etl.transform import incluir_coluna_total, ajustando_valor_negativo
+from etl.transform import incluir_coluna_total, ajustando_valor_negativo, padronizar_campo_data
 
 
 
@@ -17,7 +17,7 @@ def test_transform_data_return_colum_total():
 def test_ajustando_valor_negativo():
     df = pd.DataFrame({
 
-        'quantidade' : [-2,3,-4,6,8]
+        'quantidade' : [-2,3,-4,6,-8]
 
     })
 
@@ -27,6 +27,14 @@ def test_ajustando_valor_negativo():
 
     assert df_result['quantidade'].tolist() == valores_esperados
 
+def test_padroniza_data():
+    df = pd.DataFrame({
+        'data_venda' : ['2025/02/15']
+    })
+
+    data_esperada = ['15/02/25']
+    df_result = padronizar_campo_data(df)
+    assert df_result['data_venda'].tolist() == data_esperada
 
 
 
