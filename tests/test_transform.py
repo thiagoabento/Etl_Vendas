@@ -17,7 +17,7 @@ def test_transform_data_return_colum_total():
 def test_ajustando_valor_negativo():
     df = pd.DataFrame({
 
-        'quantidade' : [-2,3,-4,6,5]
+        'quantidade' : [-2,3,-4,6,8]
 
     })
 
