@@ -21,7 +21,7 @@ def test_ajustando_valor_negativo():
 
     })
 
-    valores_esperados = [2.0, 3.0, 4.0, 6.0, 5.0]
+    valores_esperados = [2.0, 3.0, 4.0, 6.0, 8.0]
 
     df_result = ajustando_valor_negativo(df)
 
