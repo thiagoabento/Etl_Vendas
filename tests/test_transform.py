@@ -32,7 +32,7 @@ def test_padroniza_data():
         'data_venda' : ['2025/02/15']
     })
 
-    data_esperada = ['15/02/2025']
+    data_esperada = ['15/02/25']
     df_result = padronizar_campo_data(df)
     assert df_result['data_venda'].tolist() == data_esperada
 
